@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-26T23:32:22Z",
+  "generated": "2026-11-30T09:53:06Z",
   "image": "smokeping",
   "tags": {
     "pkg-aarch64": {
       "app_version": "2.9.0_2",
       "arch": "aarch64",
-      "generated": "2026-11-26T23:30:25Z",
+      "generated": "2026-11-30T09:51:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -284,6 +284,13 @@
             ],
             "name": "dejavu",
             "version": "2.37_4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1678,6 +1685,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
+          },
+          {
+            "licenses": [
               "Libpng"
             ],
             "name": "png",
@@ -1745,11 +1759,6 @@
         "php": [],
         "python": [
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "packaging",
             "purl": "",
             "version": "26.3"
@@ -1761,21 +1770,21 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 230,
+        "freebsd": 232,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 2,
+        "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 232
+        "total": 233
       }
     },
     "pkg-latest-aarch64": {
       "app_version": "2.9.0_2",
       "arch": "aarch64",
-      "generated": "2026-11-26T23:30:29Z",
+      "generated": "2026-11-30T09:51:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2022,14 +2031,14 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -2054,6 +2063,13 @@
             ],
             "name": "dejavu",
             "version": "2.37_4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -2211,7 +2227,7 @@
               "MIT"
             ],
             "name": "libfontenc",
-            "version": "1.1.9"
+            "version": "1.1.10"
           },
           {
             "licenses": [
@@ -2312,7 +2328,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.6_18,3"
+            "version": "1.30.7_1,3"
           },
           {
             "licenses": [
@@ -2481,7 +2497,7 @@
               "GPLv1+"
             ],
             "name": "p5-Cpanel-JSON-XS",
-            "version": "4.81"
+            "version": "4.82"
           },
           {
             "licenses": [
@@ -2983,7 +2999,7 @@
               "GPLv1+"
             ],
             "name": "p5-Package-Stash-XS",
-            "version": "0.30"
+            "version": "0.32"
           },
           {
             "licenses": [
@@ -3444,11 +3460,18 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
-              "Libpng"
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
+          },
+          {
+            "licenses": [
+              "libpng-2.0"
             ],
             "name": "png",
             "version": "1.6.59_1"
@@ -3518,11 +3541,6 @@
         "php": [],
         "python": [
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "packaging",
             "purl": "",
             "version": "26.3"
@@ -3534,15 +3552,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 230,
+        "freebsd": 232,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 2,
+        "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 232
+        "total": 233
       }
     }
   }
