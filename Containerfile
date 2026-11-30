@@ -30,7 +30,8 @@ LABEL org.opencontainers.image.title="SmokePing" \
       io.daemonless.healthcheck-url="${HEALTHCHECK_ENDPOINT}"
 
 # Install from FreeBSD packages
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PKG_NAME} fcgiwrap spawn-fcgi && \
     SMOKEPING_VERSION=$(pkg info ${PKG_NAME} | sed -n 's/.*Version.*: *//p') && \
     mkdir -p /app && echo "$SMOKEPING_VERSION" > /app/version && \
