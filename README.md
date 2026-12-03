@@ -18,13 +18,8 @@ Network latency monitor with historical graphing — tracks round-trip times and
 | **Source** | [https://github.com/oetiker/smokeping](https://github.com/oetiker/smokeping) |
 | **Website** | [https://oss.oetiker.ch/smokeping/](https://oss.oetiker.ch/smokeping/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
-| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -113,6 +108,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **SmokePing** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install smokeping
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -159,6 +162,12 @@ Open `http://<server>:80` from another machine (the server's own browser can't u
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `80` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
+| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
