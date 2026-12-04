@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15
+ARG BASE_VERSION=15.1
 FROM ghcr.io/daemonless/nginx-base:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
@@ -38,12 +38,15 @@ RUN pkg-slim enable && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
-# Backport of upstream 54e23d2e (unreleased): rrdtool 1.10+ reports
-# RRDs::VERSION as 1.010/1.011, below smokeping's `>= 1.199908` gate, which
-# disables every colon escape in the graph code and breaks graph rendering.
+# Backport of upstream 54e23d2e (FreeBSD ports 8cee9e23 / 2.9.0_4+): rrdtool
+# 1.10+ reports RRDs::VERSION as 1.010/1.011, below smokeping's `>= 1.199908`
+# gate, which disables colon escapes in graph code. Apply only when the pkg
+# build does not carry the ports patch yet (quarterly / lagging aarch64).
 COPY patches/ /tmp/patches/
-RUN patch -d /usr/local/smokeping -p1 < /tmp/patches/smokeping-2.9.0-rrds-version-gate.patch && \
-    find /usr/local/smokeping -name '*.orig' -delete && \
+RUN if grep -rq 199908 /usr/local/smokeping; then \
+        patch -N -d /usr/local/smokeping -p1 < /tmp/patches/smokeping-2.9.0-rrds-version-gate.patch && \
+        find /usr/local/smokeping -name '*.orig' -delete; \
+    fi && \
     ! grep -rq 199908 /usr/local/smokeping && \
     rm -rf /tmp/patches
 
