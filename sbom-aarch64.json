@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T02:03:46Z",
+  "generated": "2026-12-10T11:16:27Z",
   "image": "smokeping",
   "tags": {
     "pkg-aarch64": {
       "app_version": "2.9.0_3",
       "arch": "aarch64",
-      "generated": "2026-12-07T02:01:54Z",
+      "generated": "2026-12-10T11:11:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1782,9 +1782,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "2.9.0_3",
+      "app_version": "2.9.0_4",
       "arch": "aarch64",
-      "generated": "2026-12-07T02:01:58Z",
+      "generated": "2026-12-10T11:12:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2097,7 +2097,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -2150,7 +2150,7 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
@@ -2662,7 +2662,7 @@
               "GPLv1+"
             ],
             "name": "p5-HTML-Parser",
-            "version": "3.83"
+            "version": "3.87"
           },
           {
             "licenses": [
@@ -2928,7 +2928,7 @@
               "MIT"
             ],
             "name": "p5-Net-DNS",
-            "version": "1.57,1"
+            "version": "1.58,1"
           },
           {
             "licenses": [
@@ -3246,7 +3246,7 @@
               "GPLv1+"
             ],
             "name": "p5-URI",
-            "version": "5.34"
+            "version": "5.40"
           },
           {
             "licenses": [
@@ -3510,7 +3510,7 @@
               "GPLv2"
             ],
             "name": "smokeping",
-            "version": "2.9.0_3"
+            "version": "2.9.0_4"
           },
           {
             "licenses": [
