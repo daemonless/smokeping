@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-04T11:31:15Z",
+  "generated": "2026-12-11T00:22:36Z",
   "image": "smokeping",
   "tags": {
     "pkg-amd64": {
-      "app_version": "2.9.0_3",
+      "app_version": "2.9.0_4",
       "arch": "amd64",
-      "generated": "2026-12-04T11:29:50Z",
+      "generated": "2026-12-11T00:21:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1142,7 +1142,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -1731,7 +1731,7 @@
               "GPLv2"
             ],
             "name": "smokeping",
-            "version": "2.9.0_3"
+            "version": "2.9.0_4"
           },
           {
             "name": "spawn-fcgi",
