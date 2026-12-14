@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T00:22:36Z",
+  "generated": "2026-12-14T14:25:22Z",
   "image": "smokeping",
   "tags": {
     "pkg-amd64": {
       "app_version": "2.9.0_4",
       "arch": "amd64",
-      "generated": "2026-12-11T00:21:48Z",
+      "generated": "2026-12-14T14:24:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -274,7 +274,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -385,7 +385,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -448,7 +448,7 @@
               "MIT"
             ],
             "name": "libfontenc",
-            "version": "1.1.9"
+            "version": "1.1.10"
           },
           {
             "licenses": [
@@ -549,14 +549,14 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7,3"
+            "version": "1.30.9_1,3"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -667,7 +667,7 @@
               "GPLv1+"
             ],
             "name": "p5-Clone",
-            "version": "0.50"
+            "version": "0.51"
           },
           {
             "licenses": [
@@ -718,7 +718,7 @@
               "GPLv1+"
             ],
             "name": "p5-Cpanel-JSON-XS",
-            "version": "4.52"
+            "version": "4.83"
           },
           {
             "licenses": [
@@ -1405,7 +1405,7 @@
               "GPLv1+"
             ],
             "name": "p5-TimeDate",
-            "version": "2.35,1"
+            "version": "2.36,1"
           },
           {
             "licenses": [
@@ -1659,7 +1659,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
@@ -1784,7 +1784,7 @@
     "pkg-latest-amd64": {
       "app_version": "2.9.0_4",
       "arch": "amd64",
-      "generated": "2026-12-04T11:30:20Z",
+      "generated": "2026-12-14T14:23:28Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1849,7 +1849,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1968,7 +1968,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1989,7 +1989,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2164,7 +2164,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -2286,7 +2286,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -2328,14 +2328,14 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7_2,3"
+            "version": "1.30.8_6,3"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -2497,7 +2497,7 @@
               "GPLv1+"
             ],
             "name": "p5-Cpanel-JSON-XS",
-            "version": "4.82"
+            "version": "4.83"
           },
           {
             "licenses": [
@@ -2662,7 +2662,7 @@
               "GPLv1+"
             ],
             "name": "p5-HTML-Parser",
-            "version": "3.83"
+            "version": "3.87"
           },
           {
             "licenses": [
@@ -2921,14 +2921,14 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "p5-Net-DNS",
-            "version": "1.57,1"
+            "version": "1.58,1"
           },
           {
             "licenses": [
@@ -3184,7 +3184,7 @@
               "GPLv1+"
             ],
             "name": "p5-TimeDate",
-            "version": "2.35,1"
+            "version": "2.36,1"
           },
           {
             "licenses": [
@@ -3246,7 +3246,7 @@
               "GPLv1+"
             ],
             "name": "p5-URI",
-            "version": "5.34"
+            "version": "5.40"
           },
           {
             "licenses": [
@@ -3431,14 +3431,14 @@
               "LGPL21+"
             ],
             "name": "pango",
-            "version": "1.58.2_1"
+            "version": "1.59.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
@@ -3532,7 +3532,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
