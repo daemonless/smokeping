@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T14:38:28Z",
+  "generated": "2026-12-16T12:53:38Z",
   "image": "smokeping",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "2.9.0_3",
+      "app_version": "2.9.0_4",
       "arch": "aarch64",
-      "generated": "2026-12-14T14:35:46Z",
+      "generated": "2026-12-16T12:51:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -448,7 +448,7 @@
               "MIT"
             ],
             "name": "libfontenc",
-            "version": "1.1.9"
+            "version": "1.1.10"
           },
           {
             "licenses": [
@@ -1142,7 +1142,7 @@
               "MPL20"
             ],
             "name": "p5-Mozilla-CA",
-            "version": "20261105"
+            "version": "20261204"
           },
           {
             "licenses": [
@@ -1405,7 +1405,7 @@
               "GPLv1+"
             ],
             "name": "p5-TimeDate",
-            "version": "2.35,1"
+            "version": "2.36,1"
           },
           {
             "licenses": [
@@ -1731,7 +1731,7 @@
               "GPLv2"
             ],
             "name": "smokeping",
-            "version": "2.9.0_3"
+            "version": "2.9.0_4"
           },
           {
             "name": "spawn-fcgi",
@@ -1784,7 +1784,7 @@
     "pkg-latest-aarch64": {
       "app_version": "2.9.0_4",
       "arch": "aarch64",
-      "generated": "2026-12-14T14:35:50Z",
+      "generated": "2026-12-16T12:51:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
