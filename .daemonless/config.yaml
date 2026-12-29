@@ -7,13 +7,13 @@ build:
     - tag: pkg
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1"
+        BASE_VERSION: "15"
     - tag: pkg-latest
       aliases: ["latest"]
       containerfile: Containerfile
       default: true
       args:
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
 cit:
   mode: screenshot
   port: 80
