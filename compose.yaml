@@ -3,7 +3,7 @@ name: smokeping
 x-daemonless:
   title: "SmokePing"
   icon: ":material-pulse:"
-  category: "Utilities"
+  category: "Monitoring"
   description: "Network latency monitor with historical graphing — tracks round-trip times and packet loss to your hosts over time."
   upstream_url: "https://github.com/oetiker/smokeping"
   web_url: "https://oss.oetiker.ch/smokeping/"
